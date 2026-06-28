@@ -77,7 +77,7 @@ Business Analysis
 
 Vendor_Payment_Dashboard.xlsx
 
-Dashboard.pdf
+Case Study.pdf
 
 Dashboard.png
 
